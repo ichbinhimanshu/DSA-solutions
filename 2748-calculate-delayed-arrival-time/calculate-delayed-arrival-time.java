@@ -5,7 +5,7 @@ class Solution {
             return time;
         }
         else{
-            return time%24;
+            return time-24;
         }
     }
 }
