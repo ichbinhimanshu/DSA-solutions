@@ -5,9 +5,9 @@ class Solution {
             if(nums[i]==0){
                 return 0;
             }
-            if(nums[i]>0){
-                sum=sum*1;
-            }
+            // if(nums[i]>0){
+            //     sum=sum*1;
+            // }
             if(nums[i]<0){
                 sum=sum*-1;
             }
@@ -18,9 +18,6 @@ class Solution {
         }
         if(sum<0){
             sum = -1;
-        }
-        if(sum==0){
-            sum = 0;
         }
         return sum;
     }
